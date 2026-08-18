@@ -1,0 +1,103 @@
+[
+  {
+     "username": "admin",
+      "password": "HM_2023_test",
+      "code": "2",
+      "uuid_type": "auto",
+      "status": 200,
+      "code2": 200,
+      "msg": "成功"
+
+  },
+  {
+      "username": "",
+      "password": "HM_2023_test",
+      "code": "2",
+      "uuid_type": "auto",
+      "status": 200,
+      "code2": 500,
+      "msg": "错误"
+  },
+  {
+      "username": "admin666",
+      "password": "HM_2023_test",
+      "code": "2",
+      "uuid_type": "auto",
+      "status": 200,
+      "code2": 500,
+      "msg": "错误"
+  },
+  {
+    "username": "admin",
+    "password": "",
+    "code": "2",
+    "uuid_type": "auto",
+    "status": 200,
+    "code2": 500,
+    "msg": "错误"
+  },
+  {
+    "username": "admin",
+    "password": "HM_2023_tast",
+    "code": "2",
+    "uuid_type": "auto",
+    "status": 200,
+    "code2": 500,
+    "msg": "错误"
+  },
+  {
+    "username": "admin",
+    "password": "HM_2023_test",
+    "code": "",
+    "uuid_type": "auto",
+    "status": 200,
+    "code2": 500,
+    "msg": "错误"
+  },
+  {
+    "username": "admin",
+    "password": "HM_2023_test",
+    "code": "3",
+    "uuid_type": "auto",
+    "status": 200,
+    "code2": 500,
+    "msg": "错误"
+  },
+  {
+    "username": "admin",
+    "password": "HM_2023_test",
+    "code": "3",
+    "uuid_type": "auto",
+    "status": 200,
+    "code2": 500,
+    "msg": "错误"
+  },
+  {
+      "username": "admin",
+      "password": "HM_2023_test",
+      "code": "2",
+      "uuid_type": "empty",
+      "status": 200,
+      "code2": 500,
+      "msg": "验证码已失效"
+  },
+  {
+      "username": "admin",
+      "password": "HM_2023_test",
+      "code": "2",
+      "uuid_type": "wrong",
+      "status": 200,
+      "code2": 500,
+      "msg": "验证码已失效"
+  },
+  {
+      "username": " admin ",
+      "password": "HM_2023_test",
+      "code": "2",
+      "uuid_type": "auto",
+      "status": 200,
+      "code2": 500,
+      "msg": "错误"
+  }
+
+]

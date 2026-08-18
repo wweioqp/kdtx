@@ -1,0 +1,52 @@
+[
+  {
+    "name": "测试开发提升课01",
+    "subject": "6",
+    "price": 899,
+    "applicablePerson": "2",
+    "info": "自动化测试课程介绍",
+    "status": 200,
+    "code2": 200,
+    "msg": "操作成功"
+  },
+  {
+    "name": "",
+    "subject": "6",
+    "price": 899,
+    "applicablePerson": "2",
+    "info": "自动化测试课程介绍",
+    "status": 200,
+    "code2": 200,
+    "msg": "操作成功"
+  },
+  {
+    "name": "性能测试实战课",
+    "subject": "6",
+    "price": 999,
+    "applicablePerson": "2",
+    "info": "",
+    "status": 200,
+    "code2": 200,
+    "msg": "操作成功"
+  },
+  {
+    "name": "安全测试入门课",
+    "subject": "6",
+    "price": -100,
+    "applicablePerson": "2",
+    "info": "课程介绍",
+    "status": 200,
+    "code2": 200,
+    "msg": "操作成功"
+  },
+  {
+    "name": "UI自动化课程",
+    "subject": "6",
+    "price": 1999,
+    "applicablePerson": "2",
+    "info": "UI自动化进阶",
+    "status": 200,
+    "code2": 200,
+    "msg": "操作成功"
+  }
+]
